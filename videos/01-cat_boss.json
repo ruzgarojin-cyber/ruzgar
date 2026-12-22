@@ -1,0 +1,108 @@
+{
+ "id": "cat_boss",
+ "category": "funny",
+ "mood": "playful",
+ "title": "The Cat Who Thinks He Is The Boss 🐱",
+ "description": "Every home has one manager.",
+ "tags": [
+  "funny",
+  "short story",
+  "animation",
+  "storytime"
+ ],
+ "scenes": [
+  {
+   "bg": "room",
+   "lines": [
+    "This cat has a very serious job.",
+    "He is the boss of everything."
+   ],
+   "actors": [
+    {
+     "type": "cat",
+     "x": -0.1,
+     "action": "walk",
+     "to_x": 0.5
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "Seven o'clock, he wakes up the dog.",
+    "Nobody asked him to do that."
+   ],
+   "actors": [
+    {
+     "type": "cat",
+     "x": 0.3,
+     "action": "jump"
+    },
+    {
+     "type": "dog",
+     "x": 0.72,
+     "action": "idle"
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "Nine o'clock, he inspects the cookie jar.",
+    "Very important. Very official."
+   ],
+   "actors": [
+    {
+     "type": "cat",
+     "x": 0.3,
+     "action": "walk",
+     "to_x": 0.55
+    }
+   ],
+   "props": [
+    {
+     "type": "jar",
+     "x": 0.78
+    }
+   ]
+  },
+  {
+   "bg": "meadow",
+   "lines": [
+    "At noon, he supervises the garden.",
+    "Mostly with his eyes closed."
+   ],
+   "actors": [
+    {
+     "type": "cat",
+     "x": 0.5,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "x": 0.82
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "Then the vacuum cleaner turns on.",
+    "And the boss resigns immediately."
+   ],
+   "actors": [
+    {
+     "type": "cat",
+     "x": 0.4,
+     "action": "walk",
+     "to_x": 1.2
+    }
+   ],
+   "props": []
+  }
+ ]
+}

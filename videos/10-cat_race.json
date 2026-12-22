@@ -1,0 +1,118 @@
+{
+ "id": "cat_race",
+ "category": "funny",
+ "mood": "playful",
+ "title": "Ranking My Cat's Worst Decisions 🐈",
+ "description": "Number one still keeps me awake.",
+ "tags": [
+  "funny",
+  "short story",
+  "animation",
+  "storytime"
+ ],
+ "scenes": [
+  {
+   "bg": "room",
+   "lines": [
+    "Ranking my cat's worst decisions.",
+    "He made all of them today."
+   ],
+   "actors": [
+    {
+     "type": "cat",
+     "x": 0.5,
+     "action": "jump"
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "Number three, fighting his own reflection.",
+    "He lost."
+   ],
+   "actors": [
+    {
+     "type": "cat",
+     "x": 0.25,
+     "action": "idle"
+    },
+    {
+     "type": "cat",
+     "x": 0.75,
+     "action": "idle"
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "meadow",
+   "lines": [
+    "Number two, chasing a very big dog.",
+    "Until the dog turned around."
+   ],
+   "actors": [
+    {
+     "type": "cat",
+     "x": 0.3,
+     "action": "walk",
+     "to_x": -0.15
+    },
+    {
+     "type": "dog",
+     "x": 0.9,
+     "action": "walk",
+     "to_x": 0.4
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "meadow",
+   "lines": [
+    "Number one, climbing the tallest tree.",
+    "He has no plan for coming down."
+   ],
+   "actors": [
+    {
+     "type": "cat",
+     "x": 0.45,
+     "action": "jump"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "village_night",
+   "lines": [
+    "So now I am standing here with a ladder.",
+    "And he says he likes it up there."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "adult",
+     "x": 0.25,
+     "action": "angry"
+    },
+    {
+     "type": "cat",
+     "x": 0.78,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "ladder",
+     "x": 0.55
+    }
+   ]
+  }
+ ]
+}

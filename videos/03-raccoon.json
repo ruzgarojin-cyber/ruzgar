@@ -1,0 +1,123 @@
+{
+ "id": "raccoon",
+ "category": "ranking",
+ "mood": "playful",
+ "title": "Ranking a Raccoon's Cookie Heists 🦝🍪",
+ "description": "Three heists. One raccoon. Zero shame. An original animated story.",
+ "tags": [
+  "raccoon",
+  "funny animals",
+  "animation",
+  "ranking"
+ ],
+ "scenes": [
+  {
+   "bg": "room",
+   "lines": [
+    "Ranking this raccoon's cookie heists.",
+    "Number three, the sneaky walk."
+   ],
+   "actors": [
+    {
+     "type": "raccoon",
+     "x": -0.1,
+     "to_x": 0.55,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    {
+     "type": "jar",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "He thought he was invisible.",
+    "He was not. The dog saw everything."
+   ],
+   "actors": [
+    {
+     "type": "raccoon",
+     "x": 0.65
+    },
+    {
+     "type": "dog",
+     "x": 0.22
+    }
+   ],
+   "props": [
+    {
+     "type": "jar",
+     "x": 0.85
+    }
+   ]
+  },
+  {
+   "bg": "meadow",
+   "lines": [
+    "Number two, the flying leap.",
+    "Great height. Terrible landing."
+   ],
+   "actors": [
+    {
+     "type": "raccoon",
+     "x": 0.15,
+     "to_x": 0.75,
+     "action": "jump"
+    }
+   ],
+   "props": [
+    {
+     "type": "jar",
+     "x": 0.85
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "Number one, he asked nicely.",
+    "He looked up, with those eyes."
+   ],
+   "actors": [
+    {
+     "type": "raccoon",
+     "x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "type": "jar",
+     "x": 0.82
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "And the dog handed him the whole jar.",
+    "Crime does pay, if you're cute."
+   ],
+   "actors": [
+    {
+     "type": "dog",
+     "x": 0.25
+    },
+    {
+     "type": "raccoon",
+     "x": 0.65,
+     "action": "jump"
+    }
+   ],
+   "props": [
+    {
+     "type": "jar",
+     "x": 0.48
+    }
+   ]
+  }
+ ]
+}

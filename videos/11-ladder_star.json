@@ -1,0 +1,139 @@
+{
+ "id": "ladder_star",
+ "category": "family",
+ "mood": "warm",
+ "title": "The Grandpa Who Promised Her A Star ⭐",
+ "description": "A promise made with a ladder.",
+ "tags": [
+  "family",
+  "short story",
+  "animation",
+  "storytime"
+ ],
+ "scenes": [
+  {
+   "bg": "village_night",
+   "lines": [
+    "Mia asked her grandpa for a star.",
+    "Most people would have laughed."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "child",
+     "x": 0.3,
+     "action": "point"
+    },
+    {
+     "type": "person",
+     "look": "old_man",
+     "x": 0.7,
+     "action": "idle"
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "village_night",
+   "lines": [
+    "Instead, he carried out a tall ladder.",
+    "Wait here, he told her."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "child",
+     "x": 0.2,
+     "action": "idle"
+    },
+    {
+     "type": "person",
+     "look": "old_man",
+     "x": 0.5,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "ladder",
+     "x": 0.75
+    }
+   ]
+  },
+  {
+   "bg": "village_night",
+   "lines": [
+    "He climbed until his knees were shaking.",
+    "Of course, the sky was still too far."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "old_man",
+     "x": 0.55,
+     "action": "point"
+    },
+    {
+     "type": "person",
+     "look": "child",
+     "x": 0.2,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "ladder",
+     "x": 0.55
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "So he came back with a small lamp.",
+    "He said this one fell halfway down."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "old_man",
+     "x": 0.25,
+     "action": "idle"
+    },
+    {
+     "type": "person",
+     "look": "child",
+     "x": 0.65,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "bg": "village_night",
+   "lines": [
+    "Mia is grown up now.",
+    "She still will not let that star go out."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "woman",
+     "x": 0.3,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.65
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "bus_stop",
+ "category": "kindness",
+ "mood": "warm",
+ "title": "The Driver Who Waited One Extra Minute 🚌",
+ "description": "One minute can change a whole day.",
+ "tags": [
+  "kindness",
+  "short story",
+  "animation",
+  "storytime"
+ ],
+ "scenes": [
+  {
+   "bg": "village_day",
+   "lines": [
+    "Every morning, one bus left exactly on time.",
+    "Except when it reached Maple Street."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "adult",
+     "x": 0.2,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "bus",
+     "x": 0.68
+    }
+   ]
+  },
+  {
+   "bg": "village_day",
+   "lines": [
+    "There, the driver always waited one minute.",
+    "The passengers complained loudly."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "woman",
+     "x": 0.25,
+     "action": "angry"
+    },
+    {
+     "type": "person",
+     "look": "adult",
+     "x": 0.75,
+     "action": "angry"
+    }
+   ],
+   "props": [
+    {
+     "type": "bus",
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "village_day",
+   "lines": [
+    "He waited for an old woman.",
+    "She walked very, very slowly."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "old_woman",
+     "x": -0.05,
+     "action": "walk",
+     "to_x": 0.45
+    }
+   ],
+   "props": [
+    {
+     "type": "bus",
+     "x": 0.75
+    }
+   ]
+  },
+  {
+   "bg": "village_dusk",
+   "lines": [
+    "One day, she did not come at all.",
+    "So he stopped the engine and knocked."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "adult",
+     "x": 0.15,
+     "action": "walk",
+     "to_x": 0.65
+    }
+   ],
+   "props": [
+    {
+     "type": "bus",
+     "x": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "She had fallen and could not stand.",
+    "One extra minute saved her life."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "old_woman",
+     "x": 0.65,
+     "action": "idle"
+    },
+    {
+     "type": "person",
+     "look": "adult",
+     "x": 0.3,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "x": 0.82
+    }
+   ]
+  }
+ ]
+}

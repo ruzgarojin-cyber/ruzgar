@@ -1,0 +1,130 @@
+{
+ "id": "dog_shoe",
+ "category": "funny",
+ "mood": "playful",
+ "title": "Why This Dog Steals Only One Shoe 🐶",
+ "description": "He has a reason. It is not a good one.",
+ "tags": [
+  "funny",
+  "short story",
+  "animation",
+  "storytime"
+ ],
+ "scenes": [
+  {
+   "bg": "room",
+   "lines": [
+    "My dog steals shoes every night.",
+    "But never two. Only one."
+   ],
+   "actors": [
+    {
+     "type": "dog",
+     "x": -0.1,
+     "action": "walk",
+     "to_x": 0.6
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "x": 0.82
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "I tried hiding them on a shelf.",
+    "He brought a chair and climbed up."
+   ],
+   "actors": [
+    {
+     "type": "dog",
+     "x": 0.4,
+     "action": "jump"
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "x": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "meadow",
+   "lines": [
+    "I followed him into the garden.",
+    "He walked like a secret agent."
+   ],
+   "actors": [
+    {
+     "type": "dog",
+     "x": 0.05,
+     "action": "walk",
+     "to_x": 0.75
+    },
+    {
+     "type": "person",
+     "look": "adult",
+     "x": -0.2,
+     "action": "walk",
+     "to_x": 0.2
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "x": 0.85
+    }
+   ]
+  },
+  {
+   "bg": "meadow",
+   "lines": [
+    "Under the tree, I found all of them.",
+    "Thirty one shoes in a perfect circle."
+   ],
+   "actors": [
+    {
+     "type": "dog",
+     "x": 0.3,
+     "action": "jump"
+    },
+    {
+     "type": "person",
+     "look": "adult",
+     "x": 0.68,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "x": 0.85
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "He was not stealing them at all.",
+    "He was building the other dog a house."
+   ],
+   "actors": [
+    {
+     "type": "dog",
+     "x": 0.3,
+     "action": "idle"
+    },
+    {
+     "type": "dog",
+     "x": 0.7,
+     "action": "idle"
+    }
+   ],
+   "props": []
+  }
+ ]
+}

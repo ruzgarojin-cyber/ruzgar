@@ -1,0 +1,128 @@
+{
+ "id": "dog_wait",
+ "category": "animals",
+ "mood": "warm",
+ "title": "The Dog Who Met The Bus Every Day 🐕",
+ "description": "He knew the time without a clock.",
+ "tags": [
+  "animals",
+  "short story",
+  "animation",
+  "storytime"
+ ],
+ "scenes": [
+  {
+   "bg": "village_day",
+   "lines": [
+    "At four o'clock, a dog sits by the road.",
+    "He has never been late."
+   ],
+   "actors": [
+    {
+     "type": "dog",
+     "x": -0.1,
+     "action": "walk",
+     "to_x": 0.3
+    }
+   ],
+   "props": [
+    {
+     "type": "clock",
+     "x": 0.75,
+     "time": "4:00"
+    }
+   ]
+  },
+  {
+   "bg": "village_day",
+   "lines": [
+    "The bus stops, and a little girl jumps off.",
+    "He acts like she was gone ten years."
+   ],
+   "actors": [
+    {
+     "type": "dog",
+     "x": 0.3,
+     "action": "jump"
+    },
+    {
+     "type": "person",
+     "look": "child",
+     "x": 0.55,
+     "action": "wave"
+    }
+   ],
+   "props": [
+    {
+     "type": "bus",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "village_dusk",
+   "lines": [
+    "One day, the girl moved to the city.",
+    "Nobody could explain that to him."
+   ],
+   "actors": [
+    {
+     "type": "dog",
+     "x": 0.45,
+     "action": "idle"
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "village_night",
+   "lines": [
+    "So every day, he kept waiting.",
+    "Through rain, and then through snow."
+   ],
+   "actors": [
+    {
+     "type": "dog",
+     "x": 0.4,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.75
+    },
+    {
+     "type": "snow",
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "village_day",
+   "lines": [
+    "Until one spring, a young woman stepped off.",
+    "He knew her before she said a word."
+   ],
+   "actors": [
+    {
+     "type": "dog",
+     "x": 0.2,
+     "action": "jump"
+    },
+    {
+     "type": "person",
+     "look": "woman",
+     "x": 0.6,
+     "action": "wave"
+    }
+   ],
+   "props": [
+    {
+     "type": "bus",
+     "x": 0.82
+    }
+   ]
+  }
+ ]
+}
