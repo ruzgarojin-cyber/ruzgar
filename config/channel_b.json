@@ -1,0 +1,17 @@
+{
+  "key": "channel_b",
+  "enabled": false,
+  "label": "Kanal B - komik hayvan hikayeleri (yer tutucu niş, değiştirin)",
+  "expected_channel_id": "",
+  "privacy": "private",
+  "publish_slots_utc": ["15:00", "19:00", "00:00"],
+  "voice": "af_heart",
+  "speed": 0.95,
+  "category_id": "1",
+  "made_for_kids": false,
+  "hashtags": ["#shorts", "#funnyanimals", "#animation"],
+  "niche": "funny animal stories told as rankings or mini heists",
+  "research_query": "funny animal animation shorts",
+  "max_uploads_per_day": 1,
+  "min_queue": 3
+}

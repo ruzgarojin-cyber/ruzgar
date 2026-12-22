@@ -1,0 +1,11 @@
+{"id":"lamp","category":"kindness","mood":"warm",
+"title":"Why Did She Leave This Lamp On Every Night? 🏮",
+"description":"One window, one lamp, and a promise nobody knew about. An original animated short story.",
+"tags":["short story","storytime","animation","kindness"],
+"scenes":[
+{"bg":"village_night","lines":["Every night, one window stayed bright.","Old Mara never turned her lamp off."],"actors":[{"type":"person","look":"old_woman","x":0.7}],"props":[{"type":"lamp","x":0.4}]},
+{"bg":"village_night","lines":["Her neighbors said it was a waste.","She just smiled and filled it again."],"actors":[{"type":"person","look":"adult","x":0.2,"action":"angry"},{"type":"person","look":"old_woman","x":0.75}],"props":[{"type":"lamp","x":0.5}]},
+{"bg":"forest","lines":["One winter, a storm swallowed the road.","A child was lost in the dark."],"actors":[{"type":"person","look":"child","x":-0.1,"to_x":0.55,"action":"walk"}],"props":[{"type":"snow"}]},
+{"bg":"village_night","lines":["Then she saw one small golden square.","And she walked straight toward it."],"actors":[{"type":"person","look":"child","x":0.05,"to_x":0.5,"action":"walk"}],"props":[{"type":"lamp","x":0.8},{"type":"snow"}]},
+{"bg":"village_night","lines":["Thirty years later, Mara's house was empty.","But the window was still shining."],"actors":[{"type":"person","look":"adult","x":0.3}],"props":[{"type":"lamp","x":0.65}]}
+]}

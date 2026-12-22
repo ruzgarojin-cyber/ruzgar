@@ -1,0 +1,17 @@
+{
+  "key": "channel_a",
+  "enabled": false,
+  "label": "Kanal A - kısa hikayeler",
+  "expected_channel_id": "",
+  "privacy": "private",
+  "publish_slots_utc": ["13:00", "17:00", "22:00"],
+  "voice": "am_michael",
+  "speed": 0.9,
+  "category_id": "1",
+  "made_for_kids": false,
+  "hashtags": ["#shorts", "#storytime", "#animation"],
+  "niche": "heartwarming short stories with a twist ending",
+  "research_query": "animated short story shorts",
+  "max_uploads_per_day": 1,
+  "min_queue": 3
+}

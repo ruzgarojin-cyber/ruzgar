@@ -1,0 +1,22 @@
+name: Kanal B
+on:
+  schedule:
+    - cron: '30 9 * * *'
+    - cron: '30 8 * * 1'
+  workflow_dispatch:
+    inputs:
+      command:
+        type: choice
+        options: [preview, check, daily, weekly]
+        default: preview
+concurrency: channel-b
+permissions:
+  contents: write
+  issues: write
+jobs:
+  go:
+    uses: ./.github/workflows/run.yml
+    with:
+      channel: channel_b
+      command: ${{ github.event.inputs.command || (github.event.schedule == '30 8 * * 1' && 'weekly') || 'daily' }}
+    secrets: inherit
