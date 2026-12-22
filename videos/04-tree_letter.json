@@ -1,0 +1,129 @@
+{
+ "id": "tree_letter",
+ "category": "mystery",
+ "mood": "mystery",
+ "title": "She Found A Letter Inside An Old Tree 🌳",
+ "description": "Someone wrote it a long time ago.",
+ "tags": [
+  "mystery",
+  "short story",
+  "animation",
+  "storytime"
+ ],
+ "scenes": [
+  {
+   "bg": "forest",
+   "lines": [
+    "Lina was walking home through the woods.",
+    "Then she saw something inside a tree."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "child",
+     "x": -0.1,
+     "action": "walk",
+     "to_x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "lines": [
+    "It was a letter, yellow and folded.",
+    "On the front, it said, for whoever is sad."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "child",
+     "x": 0.45,
+     "action": "point"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "x": 0.75
+    }
+   ]
+  },
+  {
+   "bg": "village_dusk",
+   "lines": [
+    "Inside were just three small words.",
+    "Keep going. Please."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "child",
+     "x": 0.5,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "That night, Lina wrote her own letter.",
+    "She did not know who would find it."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "child",
+     "x": 0.35,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.75
+    },
+    {
+     "type": "chair",
+     "x": 0.55
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "lines": [
+    "Years later, an old man opened it.",
+    "And for the first time that winter, he smiled."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "old_man",
+     "x": 0.45,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "tree",
+     "x": 0.78
+    },
+    {
+     "type": "snow",
+     "x": 0.5
+    }
+   ]
+  }
+ ]
+}

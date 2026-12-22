@@ -1,0 +1,125 @@
+{
+ "id": "raccoon_job",
+ "category": "funny",
+ "mood": "playful",
+ "title": "A Raccoon Applies For A Job 🦝💼",
+ "description": "The interview did not go as planned.",
+ "tags": [
+  "funny",
+  "short story",
+  "animation",
+  "storytime"
+ ],
+ "scenes": [
+  {
+   "bg": "city_night",
+   "lines": [
+    "This raccoon decided to get a real job.",
+    "No more stealing. He promised."
+   ],
+   "actors": [
+    {
+     "type": "raccoon",
+     "x": -0.1,
+     "action": "walk",
+     "to_x": 0.5
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "At the interview, he wore his best mask.",
+    "He was born wearing it."
+   ],
+   "actors": [
+    {
+     "type": "raccoon",
+     "x": 0.3,
+     "action": "idle"
+    },
+    {
+     "type": "person",
+     "look": "woman",
+     "x": 0.75,
+     "action": "idle"
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "What is your greatest skill, she asked.",
+    "He opened her locked drawer in two seconds."
+   ],
+   "actors": [
+    {
+     "type": "raccoon",
+     "x": 0.4,
+     "action": "jump"
+    },
+    {
+     "type": "person",
+     "look": "woman",
+     "x": 0.75,
+     "action": "angry"
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "She gave him one chance.",
+    "Guard the cookie jar until morning."
+   ],
+   "actors": [
+    {
+     "type": "raccoon",
+     "x": 0.35,
+     "action": "idle"
+    },
+    {
+     "type": "person",
+     "look": "woman",
+     "x": 0.1,
+     "action": "point"
+    }
+   ],
+   "props": [
+    {
+     "type": "jar",
+     "x": 0.72
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "In the morning, the jar was perfectly safe.",
+    "It was also completely empty."
+   ],
+   "actors": [
+    {
+     "type": "raccoon",
+     "x": 0.4,
+     "action": "idle"
+    },
+    {
+     "type": "person",
+     "look": "woman",
+     "x": 0.8,
+     "action": "angry"
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "x": 0.15
+    }
+   ]
+  }
+ ]
+}

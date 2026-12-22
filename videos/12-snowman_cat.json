@@ -1,0 +1,139 @@
+{
+ "id": "snowman_cat",
+ "category": "animals",
+ "mood": "warm",
+ "title": "The Kitten Who Would Not Leave The Snow ❄️",
+ "description": "She was waiting for someone.",
+ "tags": [
+  "animals",
+  "short story",
+  "animation",
+  "storytime"
+ ],
+ "scenes": [
+  {
+   "bg": "village_night",
+   "lines": [
+    "During the storm, a kitten sat outside.",
+    "She refused to come in."
+   ],
+   "actors": [
+    {
+     "type": "cat",
+     "x": 0.5,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "snow",
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "village_night",
+   "lines": [
+    "A boy offered her warm milk.",
+    "She drank it, then went right back."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "child",
+     "x": 0.15,
+     "action": "walk",
+     "to_x": 0.3
+    },
+    {
+     "type": "cat",
+     "x": 0.7,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "snow",
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "village_night",
+   "lines": [
+    "For three nights, she watched the road.",
+    "Always the same dark corner."
+   ],
+   "actors": [
+    {
+     "type": "cat",
+     "x": 0.4,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.8
+    },
+    {
+     "type": "snow",
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "forest",
+   "lines": [
+    "So the boy took a lamp and followed her.",
+    "Deep behind the trees, something moved."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "child",
+     "x": 0.1,
+     "action": "walk",
+     "to_x": 0.45
+    },
+    {
+     "type": "cat",
+     "x": 0.4,
+     "action": "walk",
+     "to_x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "type": "snow",
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "It was her brother, tiny and frozen.",
+    "Tonight, they sleep in the same basket."
+   ],
+   "actors": [
+    {
+     "type": "cat",
+     "x": 0.35,
+     "action": "idle"
+    },
+    {
+     "type": "cat",
+     "x": 0.65,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.85
+    }
+   ]
+  }
+ ]
+}

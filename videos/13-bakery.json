@@ -1,0 +1,138 @@
+{
+ "id": "bakery",
+ "category": "kindness",
+ "mood": "warm",
+ "title": "Why The Baker Always Made One Extra Bread 🍞",
+ "description": "Nobody paid for it. Somebody needed it.",
+ "tags": [
+  "kindness",
+  "short story",
+  "animation",
+  "storytime"
+ ],
+ "scenes": [
+  {
+   "bg": "village_day",
+   "lines": [
+    "Every dawn, the baker made one extra loaf.",
+    "She never put a price on it."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "woman",
+     "x": 0.3,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.75
+    }
+   ]
+  },
+  {
+   "bg": "village_day",
+   "lines": [
+    "She left it on a chair by the door.",
+    "By noon, it was always gone."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "woman",
+     "x": 0.15,
+     "action": "walk",
+     "to_x": 0.4
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "bg": "village_dusk",
+   "lines": [
+    "Who takes it, her husband wanted to know.",
+    "She said she had never looked."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "adult",
+     "x": 0.2,
+     "action": "angry"
+    },
+    {
+     "type": "person",
+     "look": "woman",
+     "x": 0.7,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "bg": "village_night",
+   "lines": [
+    "Then came a winter with no flour.",
+    "For the first time, the chair stayed empty."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "woman",
+     "x": 0.3,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "x": 0.65
+    },
+    {
+     "type": "snow",
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "village_day",
+   "lines": [
+    "Next morning, a sack of flour sat there.",
+    "With a note. It is our turn now."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "woman",
+     "x": 0.25,
+     "action": "walk",
+     "to_x": 0.45
+    },
+    {
+     "type": "person",
+     "look": "old_man",
+     "x": 0.85,
+     "action": "wave"
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "x": 0.65
+    }
+   ]
+  }
+ ]
+}

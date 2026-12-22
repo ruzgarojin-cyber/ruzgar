@@ -1,0 +1,143 @@
+{
+ "id": "chair",
+ "category": "kindness",
+ "mood": "warm",
+ "title": "Why Did He Always Save An Empty Chair? 🪑",
+ "description": "An empty chair, and the reason it was never moved.",
+ "tags": [
+  "kindness",
+  "short story",
+  "animation",
+  "storytime"
+ ],
+ "scenes": [
+  {
+   "bg": "room",
+   "lines": [
+    "Every evening, Tomas set out two chairs.",
+    "But Tomas lived alone."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "old_man",
+     "x": 0.3,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "x": 0.75
+    }
+   ]
+  },
+  {
+   "bg": "village_day",
+   "lines": [
+    "His neighbors thought he was confused.",
+    "He only said, someone might need it."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "woman",
+     "x": 0.2,
+     "action": "point"
+    },
+    {
+     "type": "person",
+     "look": "old_man",
+     "x": 0.7,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "bg": "village_dusk",
+   "lines": [
+    "Years passed, and the chair stayed empty.",
+    "Still, he dusted it every morning."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "old_man",
+     "x": 0.35,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "bg": "village_night",
+   "lines": [
+    "Then one cold night, a stranger stopped.",
+    "Tired, hungry, and far from home."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "adult",
+     "x": -0.1,
+     "action": "walk",
+     "to_x": 0.4
+    },
+    {
+     "type": "person",
+     "look": "old_man",
+     "x": 0.8,
+     "action": "wave"
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "x": 0.6
+    },
+    {
+     "type": "snow",
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "He sat down and began to cry.",
+    "Nobody had saved him a place before."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "adult",
+     "x": 0.65,
+     "action": "idle"
+    },
+    {
+     "type": "person",
+     "look": "old_man",
+     "x": 0.25,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "x": 0.82
+    }
+   ]
+  }
+ ]
+}

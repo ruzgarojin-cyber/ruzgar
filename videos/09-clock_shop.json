@@ -1,0 +1,136 @@
+{
+ "id": "clock_shop",
+ "category": "mystery",
+ "mood": "mystery",
+ "title": "The Clock Shop That Only Opened At Night 🕰️",
+ "description": "One customer came for the same watch every year.",
+ "tags": [
+  "mystery",
+  "short story",
+  "animation",
+  "storytime"
+ ],
+ "scenes": [
+  {
+   "bg": "city_night",
+   "lines": [
+    "A tiny shop opened only at midnight.",
+    "Inside, every clock showed a different hour."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "adult",
+     "x": -0.1,
+     "action": "walk",
+     "to_x": 0.35
+    }
+   ],
+   "props": [
+    {
+     "type": "clock",
+     "x": 0.75,
+     "time": "12:00"
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "The owner said, each one is a memory.",
+    "You may rewind only once."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "old_woman",
+     "x": 0.25,
+     "action": "point"
+    },
+    {
+     "type": "person",
+     "look": "adult",
+     "x": 0.75,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "clock",
+     "x": 0.5,
+     "time": "3:40"
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    "The man chose a very small clock.",
+    "An ordinary Tuesday, five years ago."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "adult",
+     "x": 0.3,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "clock",
+     "x": 0.7,
+     "time": "7:15"
+    }
+   ]
+  },
+  {
+   "bg": "village_day",
+   "lines": [
+    "He did not fix any mistake.",
+    "He just had breakfast with his mother."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "adult",
+     "x": 0.3,
+     "action": "idle"
+    },
+    {
+     "type": "person",
+     "look": "old_woman",
+     "x": 0.7,
+     "action": "wave"
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "city_night",
+   "lines": [
+    "When he returned, the shop was gone.",
+    "But his coat still smelled like her kitchen."
+   ],
+   "actors": [
+    {
+     "type": "person",
+     "look": "adult",
+     "x": 0.5,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "lamp",
+     "x": 0.82
+    }
+   ]
+  }
+ ]
+}
