@@ -1,0 +1,11 @@
+{"id":"lamp2","category":"kindness","mood":"warm",
+"title":"Who Lit The Lamp After She Was Gone? 🏮 Part 2",
+"description":"Part 2 of the lamp story. Mara's house was empty, but her window was still shining. Watch part 1: https://youtube.com/shorts/nqMZo93OaAs",
+"tags":["short story","storytime","animation","kindness","part 2"],
+"scenes":[
+{"bg":"village_night","lines":["Mara was gone. Her house was locked.","So who was lighting her lamp?"],"actors":[],"props":[{"type":"lamp","x":0.5}]},
+{"bg":"village_night","lines":["A young man hid across the street.","At midnight, someone opened the door."],"actors":[{"type":"person","look":"adult","x":0.2},{"type":"person","look":"woman","x":-0.1,"to_x":0.75,"action":"walk"}],"props":[{"type":"lamp","x":0.5}]},
+{"bg":"room","lines":["It was the lost child, all grown up.","She had bought the old house."],"actors":[{"type":"person","look":"woman","x":0.3}],"props":[{"type":"lamp","x":0.7}]},
+{"bg":"village_night","lines":["Mara saved my life once, she said.","So this window will never go dark."],"actors":[{"type":"person","look":"woman","x":0.7},{"type":"person","look":"adult","x":0.22}],"props":[{"type":"lamp","x":0.46}]},
+{"bg":"forest","lines":["Just then, they heard a small voice.","Someone else was lost in the snow."],"actors":[{"type":"person","look":"child","x":-0.1,"to_x":0.5,"action":"walk"}],"props":[{"type":"snow"}]}
+]}
