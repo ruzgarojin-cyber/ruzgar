@@ -1,0 +1,13 @@
+import sys; sys.path.insert(0,'.')
+from kit import *; import cast, scenes as S
+s=skia.Surface(1280,720); c=s.getCanvas()
+fill(c,'2a2560','121033')
+ell(c,1150,100,60,60,'fbf3df',6); ell(c,1175,85,52,52,'1d1a48',0)
+S.pond(640,590,760,150,'6f93b8')(c)
+S.crack(420,570,1.3,0,seed=4)(c,9,1)
+for x,y,sc in ((600,500,1.7),(720,390,1.3),(560,340,1.0),(770,500,1.1)): S.note(c,x,y,sc,'ffd166')
+poly(c,[(-20,660),(400,640),(900,665),(1300,645),(1300,740),(-20,740)],'f2eef8',10,4,2)
+S.lane_people(c,'eli',1040,700,1.55,'surprised','up')
+box(c,40,40,800,250,'fbf3df',18,4,5)
+text(c,'THE POND IS',440,150,100,'2a1f2d'); text(c,'SINGING...',440,258,112,'c04a3e')
+s.makeImageSnapshot().save('thumb.jpg',skia.kJPEG,92)
